@@ -1,6 +1,6 @@
 {
   "schema_version": "2.0",
-  "generated_at": "2026-12-26T13:21:26.567Z",
+  "generated_at": "2026-12-26T13:24:51.169Z",
   "hash_algorithm": "sha256",
   "line_ending_policy": "text-lf-normalized",
   "metadata": {
@@ -39,13 +39,14 @@
       "desktop.ini"
     ],
     "custom": [
-      "PROBLEM_10890_RAW.json"
+      "PROBLEM_10890_RAW.json",
+      "evidence"
     ]
   },
-  "file_count": 40,
-  "total_bytes": 5909412,
-  "total_normalized_bytes": 5909412,
-  "root_fingerprint": "fe30879c5c9e48dec6f487153b7dd1b606d352ecccf95fe56532eaf63ad6f413",
+  "file_count": 35,
+  "total_bytes": 5094306,
+  "total_normalized_bytes": 5094306,
+  "root_fingerprint": "997bdbc72377950a78805e4d5999b5eeb53d252a829e194c556e9e01b87db84d",
   "files": [
     {
       "path": ".gitignore",
@@ -283,41 +284,6 @@
       "bytes": 5243,
       "normalized_bytes": 5243,
       "sha256": "6ef1f34c2eed85c1a79dece4e253089df6af50528031438edb98256dffd65d74",
-      "mode": "text-lf"
-    },
-    {
-      "path": "evidence/01_desktop_overview.png",
-      "bytes": 335812,
-      "normalized_bytes": 335812,
-      "sha256": "7d40de9d30e48aa9a6016053b096d86e7e5d82c48a6076fa5a81b76abeb4b935",
-      "mode": "binary"
-    },
-    {
-      "path": "evidence/02_crossfilter_anomaly.png",
-      "bytes": 196538,
-      "normalized_bytes": 196538,
-      "sha256": "7cbfe26f6b19fae606bc45fa3e998d299c62bc6a63d61e626652efa869ee8eee",
-      "mode": "binary"
-    },
-    {
-      "path": "evidence/03_storage_simulator.png",
-      "bytes": 196728,
-      "normalized_bytes": 196728,
-      "sha256": "af66b5097112f6486041d3ac7f6872aacd0ca943c671be7f19408ff0d2a47061",
-      "mode": "binary"
-    },
-    {
-      "path": "evidence/04_mobile_dashboard.png",
-      "bytes": 82401,
-      "normalized_bytes": 82401,
-      "sha256": "8dd3f97e172ae34c32397b951efd9a3e5b9d2e723794aca72c0e100d900f2b61",
-      "mode": "binary"
-    },
-    {
-      "path": "evidence/playwright_rubric_report.json",
-      "bytes": 3627,
-      "normalized_bytes": 3627,
-      "sha256": "cb5d794f9c91d6994d173e9720bf999af1d3e13375b6502da42a086284060fa8",
       "mode": "text-lf"
     },
     {
