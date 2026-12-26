@@ -22,8 +22,12 @@ function loadPlaywright() {
   const candidates = [
     path.join(REPO_ROOT, '04_rubric', 'package.json'),
     path.join(REPO_ROOT, '03_reference', 'package.json'),
-    'D:\\Gemini\\make money\\tools\\pw\\package.json',
+    path.join(REPO_ROOT, 'package.json'),
   ];
+  if (process.env.PLAYWRIGHT_MODULE_PATH) {
+    const custom = path.resolve(process.env.PLAYWRIGHT_MODULE_PATH);
+    candidates.push(path.join(custom, 'package.json'));
+  }
   for (const pkg of candidates) {
     if (fs.existsSync(pkg)) {
       try {

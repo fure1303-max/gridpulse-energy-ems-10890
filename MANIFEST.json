@@ -1,6 +1,6 @@
 {
   "schema_version": "2.0",
-  "generated_at": "2026-12-26T13:24:51.169Z",
+  "generated_at": "2026-12-26T13:26:40.618Z",
   "hash_algorithm": "sha256",
   "line_ending_policy": "text-lf-normalized",
   "metadata": {
@@ -44,9 +44,9 @@
     ]
   },
   "file_count": 35,
-  "total_bytes": 5094306,
-  "total_normalized_bytes": 5094306,
-  "root_fingerprint": "997bdbc72377950a78805e4d5999b5eeb53d252a829e194c556e9e01b87db84d",
+  "total_bytes": 5094466,
+  "total_normalized_bytes": 5094466,
+  "root_fingerprint": "30e3972b8c5a42dccf8fe6e09c31bdd1ed95cfa0831e319ee8778e7882413cad",
   "files": [
     {
       "path": ".gitignore",
@@ -253,9 +253,9 @@
     },
     {
       "path": "04_rubric/verify_ems.mjs",
-      "bytes": 25541,
-      "normalized_bytes": 25541,
-      "sha256": "51d3b5f21e369d05500e3a05a8bcad4c613d5e18f0a3fca9a7dc51448d407b28",
+      "bytes": 25701,
+      "normalized_bytes": 25701,
+      "sha256": "81dbaef691e4536a30befc6411d1060410c470124c0335d01aebd17b3828febc",
       "mode": "text-lf"
     },
     {
