@@ -1,0 +1,84 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 900" width="1440" height="900">
+  <defs>
+    <linearGradient id="bgGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#090e17"/>
+      <stop offset="100%" stop-color="#0d1525"/>
+    </linearGradient>
+    <linearGradient id="areaCyan" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.35"/>
+      <stop offset="100%" stop-color="#38bdf8" stop-opacity="0.02"/>
+    </linearGradient>
+    <linearGradient id="areaGreen" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#10b981" stop-opacity="0.5"/>
+      <stop offset="100%" stop-color="#10b981" stop-opacity="0.08"/>
+    </linearGradient>
+  </defs>
+  <rect width="1440" height="900" fill="url(#bgGrad)"/>
+  <!-- Header -->
+  <rect x="24" y="16" width="1392" height="56" rx="10" fill="#111827" stroke="#334155" stroke-width="1"/>
+  <circle cx="52" cy="44" r="10" fill="#10b981" opacity="0.2" stroke="#10b981" stroke-width="2"/>
+  <text x="74" y="42" fill="#f1f5f9" font-family="system-ui,sans-serif" font-size="16" font-weight="700">GridPulse EMS · 智碳园区微电网能耗监控大屏（1440×900 桌面线框参考）</text>
+  <text x="74" y="59" fill="#94a3b8" font-family="system-ui,sans-serif" font-size="11">6 栋厂房 × 30 天 × 24 小时 = 4,320 条遥测 · 离线确定性引擎</text>
+  <rect x="1256" y="28" width="144" height="32" rx="6" fill="#0ea5e9" opacity="0.2" stroke="#38bdf8"/>
+  <text x="1328" y="49" text-anchor="middle" fill="#38bdf8" font-family="system-ui,sans-serif" font-size="12" font-weight="600">导出 CSV 报表</text>
+  <!-- Filter Bar -->
+  <rect x="24" y="82" width="1392" height="46" rx="8" fill="#111827" stroke="#334155"/>
+  <text x="42" y="110" fill="#94a3b8" font-family="system-ui,sans-serif" font-size="12">时间范围：[ 7d | 14d | 30d | 单日 ]   厂房筛选：[ 全部 6 栋 v ]   电价时段：[ 全时段 | 尖峰 | 平段 | 谷段 ]</text>
+  <rect x="1296" y="92" width="104" height="26" rx="5" fill="#1e293b" stroke="#475569"/>
+  <text x="1348" y="109" text-anchor="middle" fill="#f1f5f9" font-family="system-ui,sans-serif" font-size="11">一键重置筛选</text>
+  <!-- 5 KPI Cards -->
+  <g transform="translate(24,138)">
+    <rect x="0" y="0" width="268" height="84" rx="10" fill="#111827" stroke="#334155"/>
+    <text x="16" y="26" fill="#94a3b8" font-family="system-ui,sans-serif" font-size="12">总用电负荷 (Total Load)</text>
+    <text x="16" y="56" fill="#38bdf8" font-family="monospace" font-size="22" font-weight="700">XXX,XXX.X kWh</text>
+    <rect x="281" y="0" width="268" height="84" rx="10" fill="#111827" stroke="#334155"/>
+    <text x="297" y="26" fill="#94a3b8" font-family="system-ui,sans-serif" font-size="12">光伏发电 &amp; 自发自用率</text>
+    <text x="297" y="56" fill="#10b981" font-family="monospace" font-size="22" font-weight="700">XX,XXX kWh · XX%</text>
+    <rect x="562" y="0" width="268" height="84" rx="10" fill="#111827" stroke="#334155"/>
+    <text x="578" y="26" fill="#94a3b8" font-family="system-ui,sans-serif" font-size="12">电网净购电 &amp; 储能放电</text>
+    <text x="578" y="56" fill="#818cf8" font-family="monospace" font-size="22" font-weight="700">XXX,XXX.X kWh</text>
+    <rect x="843" y="0" width="268" height="84" rx="10" fill="#111827" stroke="#334155"/>
+    <text x="859" y="26" fill="#94a3b8" font-family="system-ui,sans-serif" font-size="12">分时峰谷电费 (整数分核算)</text>
+    <text x="859" y="56" fill="#f59e0b" font-family="monospace" font-size="22" font-weight="700">¥XXX,XXX.XX</text>
+    <rect x="1124" y="0" width="268" height="84" rx="10" fill="#111827" stroke="#334155"/>
+    <text x="1140" y="26" fill="#94a3b8" font-family="system-ui,sans-serif" font-size="12">碳排放 &amp; 绿电减碳量</text>
+    <text x="1140" y="56" fill="#f1f5f9" font-family="monospace" font-size="22" font-weight="700">XX,XXX kgCO2e</text>
+  </g>
+  <!-- Row 2: Trend Area (Left 7 cols) + Energy Sankey (Right 5 cols) -->
+  <rect x="24" y="234" width="800" height="256" rx="10" fill="#111827" stroke="#334155"/>
+  <text x="42" y="260" fill="#f1f5f9" font-family="system-ui,sans-serif" font-size="14" font-weight="600">总负荷与光伏自发自用 / 储能堆叠面积趋势图 [日粒度 | 时粒度]</text>
+  <path d="M 54 456 L 54 340 Q 210 290 380 326 T 790 315 L 790 456 Z" fill="url(#areaCyan)"/>
+  <path d="M 54 456 L 54 410 Q 240 365 420 390 T 790 382 L 790 456 Z" fill="url(#areaGreen)"/>
+  <polyline points="54,340 160,315 280,322 410,305 560,330 690,312 790,315" fill="none" stroke="#38bdf8" stroke-width="2.5"/>
+
+  <rect x="838" y="234" width="578" height="256" rx="10" fill="#111827" stroke="#334155"/>
+  <text x="856" y="260" fill="#f1f5f9" font-family="system-ui,sans-serif" font-size="14" font-weight="600">微电网能量流向桑基图 (Sankey: 源端 -&gt; 6 栋厂房 / 储能充电 / 上网)</text>
+  <rect x="872" y="286" width="16" height="58" rx="3" fill="#10b981"/>
+  <rect x="872" y="356" width="16" height="84" rx="3" fill="#f59e0b"/>
+  <rect x="872" y="450" width="16" height="24" rx="3" fill="#818cf8"/>
+  <path d="M 888 315 C 1070 315 1130 302 1290 302" stroke="#10b981" stroke-width="18" fill="none" opacity="0.35"/>
+  <path d="M 888 398 C 1070 398 1130 370 1290 370" stroke="#f59e0b" stroke-width="24" fill="none" opacity="0.35"/>
+  <path d="M 888 462 C 1070 462 1130 442 1290 442" stroke="#818cf8" stroke-width="12" fill="none" opacity="0.35"/>
+  <rect x="1290" y="286" width="14" height="184" rx="3" fill="#38bdf8" opacity="0.8"/>
+
+  <!-- Row 3: 6x24 Heatmap (Left 7 cols) + Anomaly Panel (Right 5 cols) -->
+  <rect x="24" y="502" width="800" height="226" rx="10" fill="#111827" stroke="#334155"/>
+  <text x="42" y="528" fill="#f1f5f9" font-family="system-ui,sans-serif" font-size="14" font-weight="600">6 栋建筑 × 24 小时能耗热力矩阵（144 格点击交叉筛选）</text>
+  <rect x="110" y="546" width="690" height="156" rx="4" fill="#0f172a" stroke="#1e293b"/>
+  <text x="455" y="628" text-anchor="middle" fill="#64748b" font-family="monospace" font-size="13">[ B1..B6 × 00:00..23:00 = 144 Interactive Cells ]</text>
+
+  <rect x="838" y="502" width="578" height="226" rx="10" fill="#111827" stroke="#334155"/>
+  <text x="856" y="528" fill="#f1f5f9" font-family="system-ui,sans-serif" font-size="14" font-weight="600">异常峰值越限告警列表 &amp; 下钻详情 (支持已确认持久化)</text>
+  <rect x="856" y="544" width="542" height="44" rx="6" fill="#1e1b2e" stroke="#f43f5e" stroke-opacity="0.5"/>
+  <text x="870" y="571" fill="#fda4af" font-family="system-ui,sans-serif" font-size="12">[严重越限] A1 精密智造车间 · 负荷超限 +24% · [定位下钻] [确认处理]</text>
+  <rect x="856" y="598" width="542" height="44" rx="6" fill="#1f1d18" stroke="#f59e0b" stroke-opacity="0.5"/>
+  <text x="870" y="625" fill="#fcd34d" font-family="system-ui,sans-serif" font-size="12">[峰值预警] B2 算力数据中心 · 负荷超限 +12% · [定位下钻] [确认处理]</text>
+  <rect x="856" y="652" width="542" height="60" rx="6" fill="#0f172a" stroke="#334155"/>
+  <text x="870" y="686" fill="#94a3b8" font-family="system-ui,sans-serif" font-size="12">下钻详情卡片：异常归因 · 分时负荷/光伏/购电拆解 · 调度建议</text>
+
+  <!-- Row 4: Round 2 Storage Simulator -->
+  <rect x="24" y="740" width="1392" height="142" rx="10" fill="#111827" stroke="#818cf8" stroke-opacity="0.5"/>
+  <text x="42" y="766" fill="#f1f5f9" font-family="system-ui,sans-serif" font-size="14" font-weight="600">Round 2 · 储能削峰填谷收益模拟器（容量 kWh / 最大功率 kW / 充放效率 % 实时整数分重算）</text>
+  <text x="42" y="806" fill="#94a3b8" font-family="system-ui,sans-serif" font-size="12">[ 滑块1: 储能容量 100..2000 kWh ]   [ 滑块2: 最大充放功率 50..600 kW ]   [ 滑块3: 充放效率 75..96% ]</text>
+  <text x="42" y="848" fill="#10b981" font-family="monospace" font-size="14" font-weight="700">可转移尖峰电量 | 模拟前/后电费 | 30 天净节电额 | 年化收益 &amp; 静态回收期 + 前后对比条形图</text>
+</svg>

@@ -1,0 +1,331 @@
+{
+  "schema_version": "2.0",
+  "generated_at": "2026-12-26T13:21:26.567Z",
+  "hash_algorithm": "sha256",
+  "line_ending_policy": "text-lf-normalized",
+  "metadata": {
+    "problem_id": 10890,
+    "order_code": "#02096",
+    "scenario": "数据看板·能耗管理·困难",
+    "project_slug": "gridpulse-energy-ems",
+    "unique_declaration": "Original deliverable crafted exclusively for ClawHunt order #10890 (#02096)"
+  },
+  "excludes": {
+    "dirs": [
+      ".cache",
+      ".git",
+      ".next",
+      ".nuxt",
+      ".parcel-cache",
+      ".pytest_cache",
+      ".tmp",
+      ".turbo",
+      ".venv",
+      ".vite",
+      "__pycache__",
+      "_selftest",
+      "build",
+      "coverage",
+      "dist",
+      "node_modules",
+      "temp",
+      "tmp",
+      "venv"
+    ],
+    "files": [
+      ".DS_Store",
+      "MANIFEST.json",
+      "Thumbs.db",
+      "desktop.ini"
+    ],
+    "custom": [
+      "PROBLEM_10890_RAW.json"
+    ]
+  },
+  "file_count": 40,
+  "total_bytes": 5909412,
+  "total_normalized_bytes": 5909412,
+  "root_fingerprint": "fe30879c5c9e48dec6f487153b7dd1b606d352ecccf95fe56532eaf63ad6f413",
+  "files": [
+    {
+      "path": ".gitignore",
+      "bytes": 129,
+      "normalized_bytes": 129,
+      "sha256": "20d04fc79eed0fbdbdecf03f1798831a27e1d6773aad0862ccdb169eb42c4ef0",
+      "mode": "text-lf"
+    },
+    {
+      "path": "01_prompt/TASK.md",
+      "bytes": 7366,
+      "normalized_bytes": 7366,
+      "sha256": "8d62968d77976e16a6e97f537c0b95ca8d7abc7e950bc90ddd68a2c1a268cf4a",
+      "mode": "text-lf"
+    },
+    {
+      "path": "02_inputs/design_tokens.json",
+      "bytes": 1403,
+      "normalized_bytes": 1403,
+      "sha256": "bb576d30b41490048f345c66d7c7bb212c28725bf1fdedfef1f02a632b739227",
+      "mode": "text-lf"
+    },
+    {
+      "path": "02_inputs/generate_inputs.py",
+      "bytes": 34792,
+      "normalized_bytes": 34792,
+      "sha256": "10a6a8dbe512dfed7c8389b79b3c1bc2fc2f7cfff99cd34b4a67841283246262",
+      "mode": "text-lf"
+    },
+    {
+      "path": "02_inputs/tariff_and_carbon_spec.md",
+      "bytes": 5945,
+      "normalized_bytes": 5945,
+      "sha256": "d817b0f7533bd547b7560187e0de9cf05d029bb85635b70b32563fe85df2a3c5",
+      "mode": "text-lf"
+    },
+    {
+      "path": "02_inputs/telemetry_4320.json",
+      "bytes": 2385771,
+      "normalized_bytes": 2385771,
+      "sha256": "3dc379881588840c18852b3d0106fd76676a334c3a0367694b70cf7bfd39a6b9",
+      "mode": "text-lf"
+    },
+    {
+      "path": "02_inputs/wireframe_desktop.svg",
+      "bytes": 8174,
+      "normalized_bytes": 8174,
+      "sha256": "21cb9a55a7f89f3c83fe978484f5175909ba59059206b8a0f70406d3bf834871",
+      "mode": "text-lf"
+    },
+    {
+      "path": "02_inputs/wireframe_mobile.svg",
+      "bytes": 3943,
+      "normalized_bytes": 3943,
+      "sha256": "587c3ec5e941a539e859b8dec058caaee92bdd4ca40f33dcb95cd2e5e45dda41",
+      "mode": "text-lf"
+    },
+    {
+      "path": "03_reference/index.html",
+      "bytes": 346,
+      "normalized_bytes": 346,
+      "sha256": "b4ee262b2d9e949894d274aec7d8b5a04b3e4d830fceda5710c3213a9cbdd487",
+      "mode": "text-lf"
+    },
+    {
+      "path": "03_reference/package-lock.json",
+      "bytes": 73019,
+      "normalized_bytes": 73019,
+      "sha256": "d0df65cb139d465d53f37b483d9b7d3e1a527e3fce3876361cab2b96e5f172d1",
+      "mode": "text-lf"
+    },
+    {
+      "path": "03_reference/package.json",
+      "bytes": 577,
+      "normalized_bytes": 577,
+      "sha256": "5a12d0ed10aee6a8b6212a049c2b67e2cd2f0b504ff812b283824893350d11a3",
+      "mode": "text-lf"
+    },
+    {
+      "path": "03_reference/src/App.tsx",
+      "bytes": 12408,
+      "normalized_bytes": 12408,
+      "sha256": "0d6db76f5b284a24c9820eeba13ee58ba4fc826d6d7b22aeb7abf62853146b12",
+      "mode": "text-lf"
+    },
+    {
+      "path": "03_reference/src/components/AnomalyPanel.tsx",
+      "bytes": 6369,
+      "normalized_bytes": 6369,
+      "sha256": "7f7b00333b4b35fe8dd4e4e9a8ca344d487e2cb2ab08fc4ec2d9a83ccd2770c7",
+      "mode": "text-lf"
+    },
+    {
+      "path": "03_reference/src/components/BuildingHeatmap.tsx",
+      "bytes": 6249,
+      "normalized_bytes": 6249,
+      "sha256": "57079164974ec94e3c13cde5e428af4fc66ee841575d134a39fd6f14bc630588",
+      "mode": "text-lf"
+    },
+    {
+      "path": "03_reference/src/components/EnergySankey.tsx",
+      "bytes": 8974,
+      "normalized_bytes": 8974,
+      "sha256": "fd54e9a7c0fb904bae708ae38ad06f96765621c5e85fcd328e47b3830cafd193",
+      "mode": "text-lf"
+    },
+    {
+      "path": "03_reference/src/components/FilterBar.tsx",
+      "bytes": 5347,
+      "normalized_bytes": 5347,
+      "sha256": "1407be83653142b31b903c532abee3a1a381125a6e98d2cb4f2d6a309a644654",
+      "mode": "text-lf"
+    },
+    {
+      "path": "03_reference/src/components/KpiStrip.tsx",
+      "bytes": 3991,
+      "normalized_bytes": 3991,
+      "sha256": "fc6a5955af49c0b3ae058c99cbec52cd2e93f75fbde93bfa16661a4173dbdff3",
+      "mode": "text-lf"
+    },
+    {
+      "path": "03_reference/src/components/StorageSimulator.tsx",
+      "bytes": 10646,
+      "normalized_bytes": 10646,
+      "sha256": "5e5080d465b8e9594392133e162c2f7009b5745bc6abeabff97184cc6b7e3991",
+      "mode": "text-lf"
+    },
+    {
+      "path": "03_reference/src/components/TrendAreaChart.tsx",
+      "bytes": 10778,
+      "normalized_bytes": 10778,
+      "sha256": "acf2d53b4c8d6d4e534fbf412a5e9334e4986e95ec39af89609a62cd94635a35",
+      "mode": "text-lf"
+    },
+    {
+      "path": "03_reference/src/data/telemetry_4320.json",
+      "bytes": 2385771,
+      "normalized_bytes": 2385771,
+      "sha256": "3dc379881588840c18852b3d0106fd76676a334c3a0367694b70cf7bfd39a6b9",
+      "mode": "text-lf"
+    },
+    {
+      "path": "03_reference/src/engine/emsMetrics.test.ts",
+      "bytes": 7431,
+      "normalized_bytes": 7431,
+      "sha256": "f29c21249b2a10a1043e36fc759c4028862535349076828a4de9c7a58e7eca14",
+      "mode": "text-lf"
+    },
+    {
+      "path": "03_reference/src/engine/emsMetrics.ts",
+      "bytes": 21731,
+      "normalized_bytes": 21731,
+      "sha256": "310b0f34e19158b7ce508281e9c1d651e05f5df30b45d0f858ec70a37e26d8e0",
+      "mode": "text-lf"
+    },
+    {
+      "path": "03_reference/src/main.tsx",
+      "bytes": 238,
+      "normalized_bytes": 238,
+      "sha256": "240903a71d5933c9b6910e054295ec4551c18803cd024ad6ef6d52134d96202a",
+      "mode": "text-lf"
+    },
+    {
+      "path": "03_reference/src/styles.css",
+      "bytes": 20961,
+      "normalized_bytes": 20961,
+      "sha256": "74af3b00772fbbb8d0685d75c9f75b14ecf970383de710adff1c53d925ca7d39",
+      "mode": "text-lf"
+    },
+    {
+      "path": "03_reference/src/types.ts",
+      "bytes": 5488,
+      "normalized_bytes": 5488,
+      "sha256": "e6ea650ccbc4a5d2281c459b48106b59be0f81ea6c4ac042a9fb7ad9cff893b6",
+      "mode": "text-lf"
+    },
+    {
+      "path": "03_reference/tsconfig.json",
+      "bytes": 508,
+      "normalized_bytes": 508,
+      "sha256": "1103540815beff5bd5ee7c657bdf30c87f5692de58bd983721bcd4f088207887",
+      "mode": "text-lf"
+    },
+    {
+      "path": "03_reference/vite.config.ts",
+      "bytes": 342,
+      "normalized_bytes": 342,
+      "sha256": "0ae4346fc22219201ecad0554e27ab1d771945298523fcc8de5da62b3943ee87",
+      "mode": "text-lf"
+    },
+    {
+      "path": "04_rubric/RUBRIC.md",
+      "bytes": 5763,
+      "normalized_bytes": 5763,
+      "sha256": "04c455d1c809530b88a72c3eb95d160ea16091d893bde22392f3e9e35e9868c0",
+      "mode": "text-lf"
+    },
+    {
+      "path": "04_rubric/rubric.json",
+      "bytes": 5141,
+      "normalized_bytes": 5141,
+      "sha256": "fc6aea0d2a616ec1581d5f5fa16650436f0de34f5031cf44059b5c687f50a5b1",
+      "mode": "text-lf"
+    },
+    {
+      "path": "04_rubric/verify_ems.mjs",
+      "bytes": 25541,
+      "normalized_bytes": 25541,
+      "sha256": "51d3b5f21e369d05500e3a05a8bcad4c613d5e18f0a3fca9a7dc51448d407b28",
+      "mode": "text-lf"
+    },
+    {
+      "path": "04_rubric/verify_manifest.mjs",
+      "bytes": 4292,
+      "normalized_bytes": 4292,
+      "sha256": "87728149d930e77f1667495e55d2c5cc03c3b13e3fb86a82a0b3c795717a56bc",
+      "mode": "text-lf"
+    },
+    {
+      "path": "LICENSE",
+      "bytes": 1136,
+      "normalized_bytes": 1136,
+      "sha256": "578f0611eb46a4ae2a07b4587d04ca297c5024ab1bd8489c9c9764e0141c365e",
+      "mode": "text-lf"
+    },
+    {
+      "path": "PROVENANCE_AND_LICENSE.md",
+      "bytes": 2709,
+      "normalized_bytes": 2709,
+      "sha256": "9f54a74c53d5efdf2424896ecaa3cb059463b83f24e19cda9e21306f8a342e07",
+      "mode": "text-lf"
+    },
+    {
+      "path": "README.md",
+      "bytes": 5243,
+      "normalized_bytes": 5243,
+      "sha256": "6ef1f34c2eed85c1a79dece4e253089df6af50528031438edb98256dffd65d74",
+      "mode": "text-lf"
+    },
+    {
+      "path": "evidence/01_desktop_overview.png",
+      "bytes": 335812,
+      "normalized_bytes": 335812,
+      "sha256": "7d40de9d30e48aa9a6016053b096d86e7e5d82c48a6076fa5a81b76abeb4b935",
+      "mode": "binary"
+    },
+    {
+      "path": "evidence/02_crossfilter_anomaly.png",
+      "bytes": 196538,
+      "normalized_bytes": 196538,
+      "sha256": "7cbfe26f6b19fae606bc45fa3e998d299c62bc6a63d61e626652efa869ee8eee",
+      "mode": "binary"
+    },
+    {
+      "path": "evidence/03_storage_simulator.png",
+      "bytes": 196728,
+      "normalized_bytes": 196728,
+      "sha256": "af66b5097112f6486041d3ac7f6872aacd0ca943c671be7f19408ff0d2a47061",
+      "mode": "binary"
+    },
+    {
+      "path": "evidence/04_mobile_dashboard.png",
+      "bytes": 82401,
+      "normalized_bytes": 82401,
+      "sha256": "8dd3f97e172ae34c32397b951efd9a3e5b9d2e723794aca72c0e100d900f2b61",
+      "mode": "binary"
+    },
+    {
+      "path": "evidence/playwright_rubric_report.json",
+      "bytes": 3627,
+      "normalized_bytes": 3627,
+      "sha256": "cb5d794f9c91d6994d173e9720bf999af1d3e13375b6502da42a086284060fa8",
+      "mode": "text-lf"
+    },
+    {
+      "path": "licenses.json",
+      "bytes": 15784,
+      "normalized_bytes": 15784,
+      "sha256": "9faf899e48c23aca7c35264edcc8ff9d772c6bde569242d9737542756d9630f3",
+      "mode": "text-lf"
+    }
+  ]
+}

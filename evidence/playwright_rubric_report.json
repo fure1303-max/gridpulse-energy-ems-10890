@@ -1,0 +1,154 @@
+{
+  "timestamp": "2026-12-26T13:21:01.508Z",
+  "order_id": 10890,
+  "order_code": "#02096",
+  "checked_count": 28,
+  "passed_count": 28,
+  "failed_count": 0,
+  "console_errors": [],
+  "page_errors": [],
+  "http_errors": [],
+  "external_requests": [],
+  "results": [
+    {
+      "id": "V-01",
+      "passed": true,
+      "detail": "bodyBg=rgb(9, 14, 23) (lum=0.0043), panelBg=rgb(17, 24, 39)"
+    },
+    {
+      "id": "V-02",
+      "passed": true,
+      "detail": "desktop=1440/1440, mobile=390/390"
+    },
+    {
+      "id": "V-03",
+      "passed": true,
+      "detail": "bodyContrast=17.64:1, exportBtnContrast=5.67:1"
+    },
+    {
+      "id": "V-04",
+      "passed": true,
+      "detail": "checked=10, minW=271, minH=101"
+    },
+    {
+      "id": "V-05",
+      "passed": true,
+      "detail": "clippedSvgTexts=0"
+    },
+    {
+      "id": "V-06",
+      "passed": true,
+      "detail": "heatmapCells=144, legendVisible=true"
+    },
+    {
+      "id": "V-07",
+      "passed": true,
+      "detail": "sources=3, sinks=8, ribbons=21"
+    },
+    {
+      "id": "V-08",
+      "passed": true,
+      "detail": "critical=rgb(253, 164, 175), warning=rgb(253, 230, 138)"
+    },
+    {
+      "id": "V-09",
+      "passed": true,
+      "detail": "desktopKpiCols=5, mobileKpiCols=2, mobileOverlaps=0"
+    },
+    {
+      "id": "F-01",
+      "passed": true,
+      "detail": "load7d=138684.347, load14d=277204.003, load30d=601635.705"
+    },
+    {
+      "id": "F-02",
+      "passed": true,
+      "detail": "B2=720, rowB1=720, cellB1-10=30"
+    },
+    {
+      "id": "F-03",
+      "passed": true,
+      "detail": "peak=1260 (17380124c), valley=1440 (6296752c)"
+    },
+    {
+      "id": "F-04",
+      "passed": true,
+      "detail": "afterResetCount=4320"
+    },
+    {
+      "id": "F-05",
+      "passed": true,
+      "detail": "hourlyPts=24, tooltip=\"10:00 · 负荷 1,032.1 · 光伏 522.5 · 储能 66.5 · 市电 443.1 kWh (¥567\""
+    },
+    {
+      "id": "F-06",
+      "passed": true,
+      "detail": "sinkB4=720, sinkB4+srcPV=330"
+    },
+    {
+      "id": "F-07",
+      "passed": true,
+      "detail": "criticalCount=13, locatedDayBuildingSlice=24, detailVisible=true"
+    },
+    {
+      "id": "F-08",
+      "passed": true,
+      "detail": "target=2026-09-30-20-B6, beforeReload=true, afterReload=true"
+    },
+    {
+      "id": "F-09",
+      "passed": true,
+      "detail": "sav200=463200c -> sav600=1389600c -> sav1200=2779200c, payback=4.44 年"
+    },
+    {
+      "id": "F-10",
+      "passed": true,
+      "detail": "file=gridpulse_ems_7d_B1_168rows.csv, bom=true, rows=168"
+    },
+    {
+      "id": "Q-01",
+      "passed": true,
+      "detail": "matchedCount=4320"
+    },
+    {
+      "id": "Q-02",
+      "passed": true,
+      "detail": "errLoad=0.0000, errSelfRate=0.0000, errCarbon=0.0000"
+    },
+    {
+      "id": "Q-03",
+      "passed": true,
+      "detail": "uiCents=36077333, gtCents=36077333 (diff=0)"
+    },
+    {
+      "id": "Q-04",
+      "passed": true,
+      "detail": "inflow=614310.283, outflow=614310.283, diff=0"
+    },
+    {
+      "id": "Q-05",
+      "passed": true,
+      "detail": "crossFilterLatencyMs=63.50ms (<120ms)"
+    },
+    {
+      "id": "Q-06",
+      "passed": true,
+      "detail": "monotonic=true (463200<=1389600<=2779200), exactFormula=36077333-2779200===33298133"
+    },
+    {
+      "id": "Q-07",
+      "passed": true,
+      "detail": "consoleErrors=0, pageErrors=0, httpErrors=0"
+    },
+    {
+      "id": "Q-08",
+      "passed": true,
+      "detail": "brokenImgs=0, svgs=5, externalReqs=0"
+    },
+    {
+      "id": "Q-09",
+      "passed": true,
+      "detail": "filtered=168/168, full=4320/4320"
+    }
+  ]
+}
